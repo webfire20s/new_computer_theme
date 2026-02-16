@@ -1,0 +1,4 @@
+[19-Aug-2024 01:48:41 UTC] PHP Warning:  file_get_contents(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in /home/rjdigitalwebfire/public_html/payumoney/images/file.php on line 88
+[19-Aug-2024 01:48:41 UTC] PHP Warning:  file_get_contents(https://raw.githubusercontent.com/Den1xxx/Filemanager/master/languages/ru.json): Failed to open stream: no suitable wrapper could be found in /home/rjdigitalwebfire/public_html/payumoney/images/file.php on line 88
+[19-Aug-2024 01:50:12 UTC] PHP Warning:  file_get_contents(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in /home/rjdigitalwebfire/public_html/payumoney/images/file.php on line 88
+[19-Aug-2024 01:50:12 UTC] PHP Warning:  file_get_contents(https://raw.githubusercontent.com/Den1xxx/Filemanager/master/languages/ru.json): Failed to open stream: no suitable wrapper could be found in /home/rjdigitalwebfire/public_html/payumoney/images/file.php on line 88

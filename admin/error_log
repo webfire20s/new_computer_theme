@@ -1,0 +1,894 @@
+[15-May-2020 13:32:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 11:57:00 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 11:57:34 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 11:59:33 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 12:00:31 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 12:02:10 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 12:03:40 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 12:05:33 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 12:09:45 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 12:11:11 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 12:13:15 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 12:14:45 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 13:40:27 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[18-May-2020 17:04:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:04:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:04:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:04:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:04:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:04:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[18-May-2020 17:05:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:31:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 01:32:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function unlin() in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 6
+[19-May-2020 03:09:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on boolean in /home/ajaysaudil/public_html/nyclmindia.in/admin/list_centers_failed.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/list_centers_failed.php on line 25
+[19-May-2020 03:10:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on boolean in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/edit_center.php on line 30
+[19-May-2020 03:13:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on boolean in /home/ajaysaudil/public_html/nyclmindia.in/admin/list_centers.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/list_centers.php on line 25
+[19-May-2020 03:13:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on boolean in /home/ajaysaudil/public_html/nyclmindia.in/admin/list_centers.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/list_centers.php on line 25
+[19-May-2020 03:13:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on boolean in /home/ajaysaudil/public_html/nyclmindia.in/admin/list_centers.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/list_centers.php on line 25
+[23-May-2020 06:09:28 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpJ7Pp5R' to '../uploads/slider__1590214168slider.jpg' in /home/ajaysaudil/public_html/nyclmindia.in/admin/slider.php on line 36
+[28-Jul-2020 11:32:07 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[28-Jul-2020 11:33:26 UTC] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/ajaysaudil/public_html/nyclmindia.in/admin/center_update.php on line 18
+[31-Jul-2020 06:55:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ate_default_timezone_set() in /home/ajaysaudil/public_html/nyclmindia.in/admin/includes/header.php:3
+Stack trace:
+#0 /home/ajaysaudil/public_html/nyclmindia.in/admin/index.php(2): require_once()
+#1 {main}
+  thrown in /home/ajaysaudil/public_html/nyclmindia.in/admin/includes/header.php on line 3
+[31-Aug-2020 12:40:49 Asia/Kolkata] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/nyclmindia/public_html/admin/center_update.php on line 18
+[10-Sep-2020 12:28:36 Asia/Kolkata] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/nyclmindia/public_html/admin/center_update.php on line 18
+[21-Oct-2020 17:40:37 Asia/Kolkata] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/nyclmindia/public_html/admin/center_update.php on line 18
+[30-Oct-2020 12:58:02 Asia/Kolkata] PHP Warning:  move_uploaded_file(uploads/site_manager/product__1603371138peter-bravo-de-los-rios-OklpRh8-Sns-unsplash.jpg): failed to open stream: No such file or directory in /home/nyclmindia/public_html/admin/create_certificate.php on line 24
+[30-Oct-2020 12:58:02 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpRi9efV' to 'uploads/site_manager/product__1603371138peter-bravo-de-los-rios-OklpRh8-Sns-unsplash.jpg' in /home/nyclmindia/public_html/admin/create_certificate.php on line 24
+[30-Oct-2020 12:58:19 Asia/Kolkata] PHP Warning:  move_uploaded_file(uploads/site_manager/product__1603371138peter-bravo-de-los-rios-OklpRh8-Sns-unsplash.jpg): failed to open stream: No such file or directory in /home/nyclmindia/public_html/admin/create_certificate.php on line 24
+[30-Oct-2020 12:58:19 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpAT4How' to 'uploads/site_manager/product__1603371138peter-bravo-de-los-rios-OklpRh8-Sns-unsplash.jpg' in /home/nyclmindia/public_html/admin/create_certificate.php on line 24
+[25-Dec-2020 06:51:22 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/nyclmindia/public_html/admin/includes/config.php on line 3
+[25-Dec-2020 12:21:22 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function query() on boolean in /home/nyclmindia/public_html/admin/includes/header.php:6
+Stack trace:
+#0 /home/nyclmindia/public_html/admin/index.php(2): require_once()
+#1 {main}
+  thrown in /home/nyclmindia/public_html/admin/includes/header.php on line 6
+[25-Dec-2020 06:51:23 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/nyclmindia/public_html/admin/includes/config.php on line 3
+[25-Dec-2020 12:21:23 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function query() on boolean in /home/nyclmindia/public_html/admin/includes/header.php:6
+Stack trace:
+#0 /home/nyclmindia/public_html/admin/index.php(2): require_once()
+#1 {main}
+  thrown in /home/nyclmindia/public_html/admin/includes/header.php on line 6
+[25-Dec-2020 06:51:26 UTC] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/nyclmindia/public_html/admin/includes/config.php on line 3
+[25-Dec-2020 12:21:26 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function query() on boolean in /home/nyclmindia/public_html/admin/includes/header.php:6
+Stack trace:
+#0 /home/nyclmindia/public_html/admin/index.php(2): require_once()
+#1 {main}
+  thrown in /home/nyclmindia/public_html/admin/includes/header.php on line 6
+[12-Feb-2021 14:53:59 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/hcsmco/public_html/theme/admin/our_clients.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/hcsmco/public_html/theme/admin/our_clients.php on line 70
+[12-Feb-2021 14:54:10 Asia/Kolkata] PHP Warning:  move_uploaded_file(../uploads/our_client/product__1613121850WhatsApp Image 2021-02-12 at 12.30.45 PM.jpeg): failed to open stream: No such file or directory in /home/hcsmco/public_html/theme/admin/includes/header.php on line 565
+[12-Feb-2021 14:54:10 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpgeX9gE' to '../uploads/our_client/product__1613121850WhatsApp Image 2021-02-12 at 12.30.45 PM.jpeg' in /home/hcsmco/public_html/theme/admin/includes/header.php on line 565
+[12-Feb-2021 14:54:10 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/hcsmco/public_html/theme/admin/our_clients.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/hcsmco/public_html/theme/admin/our_clients.php on line 70
+[12-Feb-2021 14:54:12 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/hcsmco/public_html/theme/admin/our_clients.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/hcsmco/public_html/theme/admin/our_clients.php on line 70
+[12-Feb-2021 14:54:54 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/hcsmco/public_html/theme/admin/our_clients.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/hcsmco/public_html/theme/admin/our_clients.php on line 70
+[08-Mar-2021 14:45:08 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/hcsmco/public_html/theme/admin/site_course.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/hcsmco/public_html/theme/admin/site_course.php on line 51
+[08-Mar-2021 14:45:27 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/hcsmco/public_html/theme/admin/site_course.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/hcsmco/public_html/theme/admin/site_course.php on line 51
+[08-Mar-2021 14:45:33 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/hcsmco/public_html/theme/admin/site_course.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/hcsmco/public_html/theme/admin/site_course.php on line 51
+[15-Mar-2021 10:57:08 Asia/Kolkata] PHP Warning:  move_uploaded_file(../uploads/uploads/logo/product__1615786028IAO_LOGO.jpg): failed to open stream: No such file or directory in /home/website999co/public_html/school/admin/includes/header.php on line 569
+[15-Mar-2021 10:57:08 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpzxBC1G' to '../uploads/uploads/logo/product__1615786028IAO_LOGO.jpg' in /home/website999co/public_html/school/admin/includes/header.php on line 569
+[15-Mar-2021 11:15:49 Asia/Kolkata] PHP Warning:  move_uploaded_file(../uploads/uploads/logo/product__1615787149IAO_LOGO.jpg): failed to open stream: No such file or directory in /home/website999co/public_html/school/admin/includes/header.php on line 569
+[15-Mar-2021 11:15:49 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpViEImy' to '../uploads/uploads/logo/product__1615787149IAO_LOGO.jpg' in /home/website999co/public_html/school/admin/includes/header.php on line 569
+[17-May-2022 18:16:43 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/digantanet/public_html/admin/add_blog.php:75
+Stack trace:
+#0 {main}
+  thrown in /home/digantanet/public_html/admin/add_blog.php on line 75
+[17-May-2022 18:16:50 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/digantanet/public_html/admin/list_products.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/digantanet/public_html/admin/list_products.php on line 31
+[17-May-2022 18:16:51 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/digantanet/public_html/admin/add_blog.php:75
+Stack trace:
+#0 {main}
+  thrown in /home/digantanet/public_html/admin/add_blog.php on line 75
+[17-May-2022 18:17:17 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/digantanet/public_html/admin/list_products.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/digantanet/public_html/admin/list_products.php on line 31
+[17-May-2022 18:17:59 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/digantanet/public_html/admin/add_blog.php:75
+Stack trace:
+#0 {main}
+  thrown in /home/digantanet/public_html/admin/add_blog.php on line 75
+[02-Dec-2022 13:49:55 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[02-Dec-2022 13:50:01 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[02-Dec-2022 13:50:15 Asia/Kolkata] PHP Warning:  Undefined array key "submit" in /home/alvtico/public_html/skill/admin/setting.php on line 5
+[02-Dec-2022 13:50:15 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/setting.php on line 17
+[02-Dec-2022 13:50:28 Asia/Kolkata] PHP Warning:  Undefined array key "submit" in /home/alvtico/public_html/skill/admin/students_files.php on line 3
+[02-Dec-2022 13:50:28 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/students_files.php on line 15
+[02-Dec-2022 13:50:31 Asia/Kolkata] PHP Warning:  Undefined array key "submit" in /home/alvtico/public_html/skill/admin/students_files.php on line 3
+[02-Dec-2022 13:50:31 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/students_files.php on line 15
+[02-Dec-2022 13:56:34 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[02-Dec-2022 13:56:41 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[02-Dec-2022 14:07:47 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[02-Dec-2022 14:07:59 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[02-Dec-2022 14:08:49 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/courses.php on line 3
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/courses.php on line 17
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/courses.php on line 23
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/courses.php on line 34
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/courses.php on line 39
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/courses.php on line 53
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined variable $input in /home/alvtico/public_html/skill/admin/courses.php on line 73
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home/alvtico/public_html/skill/admin/courses.php on line 76
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined variable $short_name in /home/alvtico/public_html/skill/admin/courses.php on line 79
+[02-Dec-2022 14:09:06 Asia/Kolkata] PHP Warning:  Undefined variable $duration in /home/alvtico/public_html/skill/admin/courses.php on line 82
+[02-Dec-2022 14:09:26 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/all_students_list.php on line 3
+[02-Dec-2022 14:09:26 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/alvtico/public_html/skill/admin/all_students_list.php on line 43
+[02-Dec-2022 14:09:26 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/alvtico/public_html/skill/admin/all_students_list.php on line 43
+[02-Dec-2022 14:10:12 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/create_certificate.php on line 3
+[02-Dec-2022 14:10:12 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/create_certificate.php on line 16
+[02-Dec-2022 08:41:27 UTC] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/get_admit_card.php on line 3
+[02-Dec-2022 14:11:48 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/manage_download.php on line 3
+[02-Dec-2022 14:13:37 Asia/Kolkata] PHP Warning:  Undefined array key "submit" in /home/alvtico/public_html/skill/admin/students_files.php on line 3
+[02-Dec-2022 14:13:37 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/students_files.php on line 15
+[02-Dec-2022 14:13:48 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/videos.php on line 3
+[02-Dec-2022 14:13:48 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/videos.php on line 10
+[02-Dec-2022 14:13:58 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[02-Dec-2022 14:14:28 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 11:16:18 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 11:16:23 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 11:24:27 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 11:24:49 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 11:25:08 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/edit_center.php on line 3
+[03-Dec-2022 11:25:08 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/alvtico/public_html/skill/admin/edit_center.php on line 11
+[03-Dec-2022 11:25:08 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/alvtico/public_html/skill/admin/edit_center.php on line 16
+[03-Dec-2022 11:25:10 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/center_update.php on line 3
+[03-Dec-2022 11:25:24 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 11:25:49 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/create_center.php on line 3
+[03-Dec-2022 11:25:49 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/create_center.php on line 33
+[03-Dec-2022 11:25:56 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/edit_center.php on line 3
+[03-Dec-2022 11:25:56 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/alvtico/public_html/skill/admin/edit_center.php on line 11
+[03-Dec-2022 11:25:56 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/alvtico/public_html/skill/admin/edit_center.php on line 16
+[03-Dec-2022 11:25:58 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/edit_center.php on line 3
+[03-Dec-2022 11:25:58 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/alvtico/public_html/skill/admin/edit_center.php on line 11
+[03-Dec-2022 11:25:58 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/alvtico/public_html/skill/admin/edit_center.php on line 16
+[03-Dec-2022 11:26:13 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/edit_center.php on line 3
+[03-Dec-2022 11:26:13 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/alvtico/public_html/skill/admin/edit_center.php on line 11
+[03-Dec-2022 11:26:13 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/alvtico/public_html/skill/admin/edit_center.php on line 16
+[03-Dec-2022 11:26:14 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/center_update.php on line 3
+[03-Dec-2022 11:27:35 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 11:39:10 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 11:39:18 Asia/Kolkata] PHP Warning:  Undefined array key "gmap" in /home/alvtico/public_html/skill/admin/index.php on line 106
+[03-Dec-2022 06:10:10 UTC] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/get_admit_card.php on line 3
+[03-Dec-2022 11:40:15 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/all_students_list.php on line 3
+[03-Dec-2022 11:40:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/alvtico/public_html/skill/admin/all_students_list.php on line 43
+[03-Dec-2022 11:40:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/alvtico/public_html/skill/admin/all_students_list.php on line 43
+[03-Dec-2022 11:40:17 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/edit_student.php on line 3
+[03-Dec-2022 11:40:44 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/get_certificate.php on line 3
+[03-Dec-2022 06:11:15 UTC] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/get_admit_card.php on line 3
+[03-Dec-2022 11:41:18 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/all_students_list.php on line 3
+[03-Dec-2022 11:41:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/alvtico/public_html/skill/admin/all_students_list.php on line 43
+[03-Dec-2022 11:41:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/alvtico/public_html/skill/admin/all_students_list.php on line 43
+[03-Dec-2022 11:41:20 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/edit_student.php on line 3
+[03-Dec-2022 11:41:21 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/all_students_list.php on line 3
+[03-Dec-2022 11:41:21 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/alvtico/public_html/skill/admin/all_students_list.php on line 43
+[03-Dec-2022 11:41:21 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/alvtico/public_html/skill/admin/all_students_list.php on line 43
+[03-Dec-2022 11:41:23 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/edit_student.php on line 3
+[03-Dec-2022 11:41:41 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/get_certificate.php on line 3
+[03-Dec-2022 11:41:44 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/videos.php on line 3
+[03-Dec-2022 11:41:44 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/videos.php on line 10
+[03-Dec-2022 11:41:58 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/alvtico/public_html/skill/admin/videos.php on line 3
+[03-Dec-2022 11:41:58 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/alvtico/public_html/skill/admin/videos.php on line 10
+[22-Dec-2022 10:10:27 Asia/Kolkata] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/icsmdabhaichin/public_html/admin/edit_center.php on line 6
+[26-Jan-2023 11:53:53 Asia/Kolkata] PHP Warning:  unlink(../uploads/centers/): Is a directory in /home/icsmdabhaichin/public_html/admin/edit_center.php on line 6
+[10-Aug-2024 15:49:59 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[10-Aug-2024 15:49:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[10-Aug-2024 15:49:59 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[10-Aug-2024 15:49:59 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[10-Aug-2024 15:50:34 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[10-Aug-2024 15:50:34 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[10-Aug-2024 20:56:19 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[10-Aug-2024 20:56:19 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[10-Aug-2024 20:56:19 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[10-Aug-2024 20:56:19 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[12-Aug-2024 17:35:01 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[12-Aug-2024 17:35:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[12-Aug-2024 17:35:01 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[12-Aug-2024 17:35:01 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[15-Aug-2024 04:23:27 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[15-Aug-2024 04:23:27 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[15-Aug-2024 04:23:27 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[15-Aug-2024 04:23:27 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 13:43:38 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 13:43:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 13:43:38 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 13:43:38 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 13:44:05 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 13:44:05 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 15:59:27 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 15:59:27 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 15:59:27 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 15:59:27 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 15:59:38 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 15:59:38 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 15:59:44 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 15:59:44 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 16:00:10 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/list_slider.php on line 3
+[17-Aug-2024 16:01:29 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 16:01:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 16:01:29 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 16:01:29 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 16:02:48 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 16:02:48 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 16:02:49 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 16:02:49 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[17-Aug-2024 16:02:52 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/list_page.php on line 3
+[17-Aug-2024 16:02:52 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/list_page.php on line 3
+[17-Aug-2024 16:03:36 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/create_center.php on line 4
+[17-Aug-2024 16:03:47 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 4
+[17-Aug-2024 16:03:47 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 10
+[17-Aug-2024 16:03:47 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 14
+[17-Aug-2024 16:03:47 Asia/Kolkata] PHP Warning:  Undefined array key "start_date" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 20
+[17-Aug-2024 16:03:47 Asia/Kolkata] PHP Warning:  Undefined array key "end_date" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 21
+[17-Aug-2024 16:03:47 Asia/Kolkata] PHP Warning:  Undefined array key "start_date" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 60
+[17-Aug-2024 16:03:47 Asia/Kolkata] PHP Warning:  Undefined array key "end_date" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 64
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 4
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 10
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Undefined array key "btn" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 14
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Undefined array key "start_date" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 20
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Undefined array key "end_date" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 21
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Undefined array key "start_date" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 60
+[17-Aug-2024 16:35:47 Asia/Kolkata] PHP Warning:  Undefined array key "end_date" in /home/rjdigitalwebfire/public_html/admin/edit_center.php on line 64
+[17-Aug-2024 20:21:59 Asia/Kolkata] PHP Warning:  Undefined array key "admin" in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 20:21:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/includes/header.php on line 34
+[17-Aug-2024 20:21:59 Asia/Kolkata] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/index.php on line 4
+[17-Aug-2024 20:21:59 Asia/Kolkata] PHP Warning:  Undefined array key "action" in /home/rjdigitalwebfire/public_html/admin/index.php on line 23
+[29-Aug-2024 09:57:23 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[29-Aug-2024 09:59:41 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[29-Aug-2024 10:01:27 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Sep-2024 03:56:22 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Sep-2024 03:57:25 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Sep-2024 04:01:37 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Sep-2024 04:01:45 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Sep-2024 04:02:45 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Sep-2024 04:02:53 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Sep-2024 04:03:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 12:35:29 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[12-Sep-2024 12:35:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[12-Sep-2024 07:08:13 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 07:08:53 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 07:09:10 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 07:09:23 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 07:12:21 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 07:16:31 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 07:16:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 07:18:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 07:19:28 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 17:36:40 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[12-Sep-2024 17:36:40 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[12-Sep-2024 12:09:01 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 12:10:14 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Sep-2024 17:56:19 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[12-Sep-2024 17:56:19 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[13-Sep-2024 01:36:43 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 01:37:10 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 01:38:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 01:38:42 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 04:05:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 04:05:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 09:54:22 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[13-Sep-2024 09:54:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[13-Sep-2024 04:26:54 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 04:27:02 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 04:27:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 04:31:26 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 10:05:56 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[13-Sep-2024 10:05:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[13-Sep-2024 05:39:48 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 05:42:04 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 05:42:27 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 05:43:39 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 05:45:52 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 05:47:02 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 05:47:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 05:48:02 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[13-Sep-2024 05:54:19 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[16-Sep-2024 11:40:33 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 11:40:33 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 06:14:15 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[16-Sep-2024 06:20:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[16-Sep-2024 06:22:51 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[16-Sep-2024 06:25:09 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[16-Sep-2024 15:02:27 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 15:02:27 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 15:48:03 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 15:48:03 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 10:20:47 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[16-Sep-2024 15:56:04 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 15:56:04 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 16:04:22 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[16-Sep-2024 16:04:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[17-Sep-2024 11:20:26 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[17-Sep-2024 11:20:26 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[17-Sep-2024 11:27:04 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[17-Sep-2024 11:27:04 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[17-Sep-2024 06:04:42 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[17-Sep-2024 06:05:17 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[17-Sep-2024 06:05:55 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[17-Sep-2024 06:08:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[17-Sep-2024 11:48:20 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[17-Sep-2024 11:48:20 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[21-Sep-2024 08:40:59 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Sep-2024 14:38:33 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[21-Sep-2024 14:38:33 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 06:53:57 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 06:53:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 07:00:53 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 07:00:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 01:32:02 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:12:47 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:15:51 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:16:39 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:17:27 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:18:09 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:18:50 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:20:33 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:24:41 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:27:01 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:28:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 03:29:26 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 13:05:54 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 13:05:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 07:37:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 07:38:08 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 13:12:09 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 13:12:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 07:43:59 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 07:44:09 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 13:31:22 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 13:31:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 08:03:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 18:04:35 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 18:04:35 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 18:13:07 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 18:13:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 16:05:50 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[22-Sep-2024 21:43:56 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 21:43:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 21:55:53 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 21:55:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:03:09 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:03:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:08:45 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:08:45 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:13:38 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:13:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:19:09 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:19:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:25:24 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 22:25:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:06:44 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:06:44 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:12:03 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:12:03 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:17:19 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:17:19 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:23:42 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:23:42 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[22-Sep-2024 23:55:55 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 05:30:07 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 05:30:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[23-Sep-2024 00:03:27 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:06:56 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:08:07 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:08:43 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:09:27 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:10:13 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:10:58 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:12:17 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:13:16 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:13:58 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[23-Sep-2024 00:19:45 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Sep-2024 16:00:13 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[24-Sep-2024 16:00:13 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[24-Sep-2024 16:06:43 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[24-Sep-2024 16:06:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[24-Sep-2024 17:57:44 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[24-Sep-2024 17:57:44 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 01:14:22 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:14:57 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:15:46 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:16:22 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:16:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:17:21 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:18:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:18:42 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:19:20 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:19:25 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:19:32 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:20:37 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:21:07 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:22:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:22:18 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:24:08 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:24:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 01:24:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 12:38:05 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 12:38:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 12:46:59 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 12:46:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:00:57 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:00:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:06:12 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:06:12 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:12:28 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:12:28 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:17:37 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:17:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:23:13 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:23:13 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:31:42 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 13:31:42 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Sep-2024 08:26:17 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:27:35 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:29:07 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:29:57 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:30:51 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:31:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:32:18 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:33:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:33:41 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Sep-2024 08:34:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Oct-2024 14:22:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Oct-2024 14:22:43 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Oct-2024 14:22:44 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Oct-2024 14:22:55 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Oct-2024 11:29:19 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[11-Oct-2024 11:29:19 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[11-Oct-2024 06:02:40 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Oct-2024 06:09:08 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Oct-2024 06:09:24 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Oct-2024 06:11:17 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Oct-2024 06:13:47 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Oct-2024 06:14:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[11-Oct-2024 18:11:38 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[11-Oct-2024 18:11:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[14-Oct-2024 12:55:16 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[14-Oct-2024 12:55:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[14-Oct-2024 07:38:14 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[15-Oct-2024 05:27:52 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[21-Oct-2024 17:17:53 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[21-Oct-2024 17:17:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[21-Oct-2024 11:50:41 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Oct-2024 11:55:05 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[26-Oct-2024 21:51:14 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[26-Oct-2024 21:51:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[26-Oct-2024 21:56:18 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[26-Oct-2024 21:56:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[26-Oct-2024 22:01:25 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[26-Oct-2024 22:01:25 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[26-Oct-2024 17:25:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[26-Oct-2024 17:26:04 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[26-Oct-2024 17:38:44 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[26-Oct-2024 17:38:51 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[27-Oct-2024 02:42:23 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:42:52 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:43:07 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:43:19 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:43:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:44:12 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:44:35 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:44:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:45:21 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:45:42 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:50:16 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:50:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:51:16 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:51:33 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[27-Oct-2024 02:51:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[30-Oct-2024 07:16:25 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[30-Oct-2024 07:16:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[30-Oct-2024 07:16:40 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[30-Oct-2024 07:17:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[30-Oct-2024 07:17:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[30-Oct-2024 07:17:59 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Nov-2024 21:37:15 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[10-Nov-2024 21:37:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[10-Nov-2024 16:12:07 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Nov-2024 16:27:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Nov-2024 16:27:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[19-Nov-2024 11:07:08 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[19-Nov-2024 11:07:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:34:10 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:41:51 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:42:16 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:43:15 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:44:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:45:58 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:49:09 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:50:48 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:51:26 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:52:53 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:53:30 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:54:48 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:55:39 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:57:20 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:57:54 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 10:59:20 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:00:09 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:01:27 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:01:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:02:05 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:02:48 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:04:01 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:04:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:06:22 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:08:43 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:11:26 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:12:14 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:13:56 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:14:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:15:53 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:16:35 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:18:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:20:12 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:20:40 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:21:18 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:22:47 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:23:19 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:25:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:25:50 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:27:13 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:27:40 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:29:01 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:29:23 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:29:46 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:30:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:31:46 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:32:04 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:32:42 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:33:05 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:33:51 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:35:39 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:37:18 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Nov-2024 11:38:57 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Nov-2024 09:42:05 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Nov-2024 09:42:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Nov-2024 04:13:42 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Nov-2024 04:14:56 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Nov-2024 09:50:29 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Nov-2024 09:50:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[25-Nov-2024 04:22:22 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Nov-2024 04:24:03 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Nov-2024 04:26:55 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[07-Dec-2024 08:27:58 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[07-Dec-2024 08:28:57 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[07-Dec-2024 08:29:08 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[07-Dec-2024 08:31:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[15-Dec-2024 01:37:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:44:28 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:45:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:45:57 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:46:24 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:46:43 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:46:59 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:47:09 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:47:50 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:48:33 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:48:45 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:48:59 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:49:54 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:50:15 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:51:03 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:51:48 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:52:31 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:52:54 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:53:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:53:37 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:53:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 01:54:13 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 02:11:53 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 08:06:15 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[15-Dec-2024 08:06:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[15-Dec-2024 02:36:18 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 02:38:54 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 02:39:21 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 02:39:40 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 02:40:35 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[15-Dec-2024 02:41:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_admit_card.php on line 3
+[21-Dec-2024 13:28:56 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[21-Dec-2024 13:28:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[21-Dec-2024 13:36:03 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[21-Dec-2024 13:36:03 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[21-Dec-2024 08:09:05 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Dec-2024 08:09:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Dec-2024 08:12:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Dec-2024 08:15:09 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Dec-2024 17:15:00 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[24-Dec-2024 17:15:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[24-Dec-2024 11:49:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Dec-2024 11:53:44 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[30-Dec-2024 17:46:54 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[30-Dec-2024 17:46:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[30-Dec-2024 12:18:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[30-Dec-2024 12:18:44 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[30-Dec-2024 12:20:04 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 06:05:20 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 06:06:41 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:46:02 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:46:32 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:49:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:50:07 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:50:37 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:53:03 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:53:28 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:54:55 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:55:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:55:41 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:56:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:57:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:57:52 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:59:28 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 11:59:52 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:01:36 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:02:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:03:45 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:04:03 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:05:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:05:53 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:07:15 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:07:35 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:09:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:09:47 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:11:05 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:11:26 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:16:07 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:16:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:20:10 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:20:31 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:23:15 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:23:40 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:28:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[31-Dec-2024 12:29:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[03-Jan-2025 14:32:31 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[03-Jan-2025 14:32:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[03-Jan-2025 14:36:20 Asia/Kolkata] PHP Warning:  Undefined array key "center" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[03-Jan-2025 14:36:20 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 115
+[04-Jan-2025 04:30:05 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[04-Jan-2025 04:30:44 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Jan-2025 11:44:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Jan-2025 11:46:10 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Jan-2025 11:46:47 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[17-Jan-2025 11:47:43 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[17-Jan-2025 11:51:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[04-Feb-2025 09:03:04 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[04-Feb-2025 09:05:15 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Feb-2025 09:45:42 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Feb-2025 09:48:21 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Feb-2025 10:03:38 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Feb-2025 10:04:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Feb-2025 10:06:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Feb-2025 10:08:20 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Feb-2025 10:18:04 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[09-Feb-2025 10:18:44 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[12-Feb-2025 05:48:59 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[17-Feb-2025 15:21:28 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[17-Feb-2025 15:22:16 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Feb-2025 08:10:23 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Feb-2025 09:29:44 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Feb-2025 10:53:47 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[21-Feb-2025 10:53:51 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Feb-2025 12:31:51 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Feb-2025 12:33:17 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[04-Mar-2025 04:55:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[04-Mar-2025 10:37:26 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[06-Mar-2025 17:41:19 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[16-Mar-2025 05:47:10 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[16-Mar-2025 05:57:30 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 12:24:09 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 06:56:00 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 06:59:42 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 12:34:33 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 07:04:45 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 07:06:13 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 12:17:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 17:55:27 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 12:28:27 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 12:28:53 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 18:03:13 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 12:34:54 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 12:35:23 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 18:08:02 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 12:39:50 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 12:40:07 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 18:14:22 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 12:45:31 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 12:45:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 18:20:28 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 12:52:24 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 12:52:58 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 18:37:20 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 18:41:55 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 18:47:17 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[24-Mar-2025 13:20:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:20:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:21:18 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:21:58 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:22:26 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:22:32 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:23:17 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:23:55 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:24:34 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[24-Mar-2025 13:25:11 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 12:59:08 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 13:07:46 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 13:12:59 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 13:18:38 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 13:23:52 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 13:29:59 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 13:34:42 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 17:32:40 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 18:09:48 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 18:14:16 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 18:25:29 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[25-Mar-2025 12:58:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 12:59:20 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:00:09 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:01:33 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:02:25 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:02:58 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:03:49 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:04:56 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:05:31 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:06:20 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:06:57 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[25-Mar-2025 13:08:19 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[26-Mar-2025 12:40:28 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[26-Mar-2025 12:48:04 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[10-Apr-2025 08:08:29 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:12:23 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:21:01 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:22:06 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:22:12 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:24:13 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:24:18 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:26:22 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:26:53 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 08:29:10 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 14:09:17 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[10-Apr-2025 14:15:00 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[10-Apr-2025 14:30:42 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[10-Apr-2025 14:39:00 Asia/Kolkata] PHP Warning:  Undefined array key "year" in /home/rjdigitalwebfire/public_html/admin/student_form.php on line 113
+[10-Apr-2025 09:12:28 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 09:14:27 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 09:15:22 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 09:16:10 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
+[10-Apr-2025 09:19:25 UTC] PHP Warning:  Undefined array key "status" in /home/rjdigitalwebfire/public_html/admin/get_certificate.php on line 3
